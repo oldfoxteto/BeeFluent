@@ -1,0 +1,9 @@
+# Default owner for everything in this repository
+* @oldfoxteto
+
+# Infrastructure and deployment configuration
+/.github/ @oldfoxteto
+/docker-compose*.yml @oldfoxteto
+/Dockerfile* @oldfoxteto
+/render.yaml @oldfoxteto
+/vercel.json @oldfoxteto
